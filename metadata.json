@@ -1,0 +1,5 @@
+{
+  "name": "SuperApp - All-in-One Service Platform",
+  "description": "A comprehensive multi-service platform for ride-hailing, food delivery, and digital payments, inspired by Gojek.",
+  "requestFramePermissions": ["geolocation"]
+}
